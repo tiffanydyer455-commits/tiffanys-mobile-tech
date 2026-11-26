@@ -1,0 +1,21 @@
+1. DOM Interaction (required) A DOM manipulation feature using querySelector + addEventListener. Examples: a mobile nav toggle (hamburger menu), a show/hide section, or a dynamic project filter. Must visibly change the page without reloading.
+
+2. Form Validation (required) JavaScript validation on your contact form:
+
+
+
+
+
+Prevent submission if required fields are empty
+
+
+
+Show accessible error messages in the DOM (not alert())
+
+
+
+Clear errors when the user corrects the field
+
+3. API Fetch (optional bonus) A fetch() call to a free public API that displays live data on your page (e.g., current weather, a fun fact, or a GitHub profile card). Must include error handling.
+
+All interactions must be keyboard accessible. Submit your updated GitHub Pages URL.
